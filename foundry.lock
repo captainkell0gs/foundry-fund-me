@@ -1,17 +1,17 @@
 {
-  "lib\\chainlink-evm": {
+  "lib/chainlink-evm": {
     "tag": {
       "name": "cre-v0.5.1",
       "rev": "a525804d900be332da791188f4bc4e4ec82b397e"
     }
   },
-  "lib\\forge-std": {
+  "lib/forge-std": {
     "tag": {
       "name": "v1.16.2",
       "rev": "bf647bd6046f2f7da30d0c2bf435e5c76a780c1b"
     }
   },
-  "lib\\foundry-devops": {
+  "lib/foundry-devops": {
     "tag": {
       "name": "0.4.0",
       "rev": "efff097a87e70c3d15661c9f2a2daeae0b33d5d5"
